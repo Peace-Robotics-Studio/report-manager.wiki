@@ -4,4 +4,4 @@ This document is for the development version of the Claver server.
 
 ***
 
-**[1. Message Structure](Message-Structure)** <BR>
+**[1. Message Protocols](Message-Structure)** <BR>
