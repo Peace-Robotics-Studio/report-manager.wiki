@@ -11,9 +11,9 @@ Welcome to the Report Manager wiki!
 </td><td>
 <BR>
 <ul>
-<li><a href="#">Mobile App</a></li>
-<li><a href="#">AI Assistant</a></li>
-<li><a href="#">Social Robot</a></li>
+<li><a href="#">Network Setup</a></li>
+<li><a href="#">Team Assignments</a></li>
+<li><a href="#">Cloud Integration</a></li>
 </ul>
 </td></tr>
 </table>
