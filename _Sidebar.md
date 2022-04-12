@@ -3,5 +3,8 @@
 - [[Home]]
 - [[Features]]
 - [[Configuration]]
+  - [[Network]]
+  - [[Collaboration]]
+  - [[Cloud]]
 - [[Development]]
 - [[Documentation]]
