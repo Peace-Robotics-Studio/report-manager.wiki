@@ -1,2 +1,13 @@
 ## Exporting student data from MyEd:
 ![alt text](https://github.com/Peace-Robotics-Studio/report-manager/blob/main/wiki/images/quick-report/1-Select-Quick-Report.png?raw=true)
+![alt text](https://github.com/Peace-Robotics-Studio/report-manager/blob/main/wiki/images/quick-report/2-Add-student-data-fields.png?raw=true)
+![alt text](https://github.com/Peace-Robotics-Studio/report-manager/blob/main/wiki/images/quick-report/3-Set-sort-order.png?raw=true)
+![alt text](https://github.com/Peace-Robotics-Studio/report-manager/blob/main/wiki/images/quick-report/4-Select-CSV-format.png?raw=true)
+![alt text](https://github.com/Peace-Robotics-Studio/report-manager/blob/main/wiki/images/quick-report/5-Set-grade-level-field-name.png?raw=true)
+![alt text](https://github.com/Peace-Robotics-Studio/report-manager/blob/main/wiki/images/quick-report/6-Set-name-field-title.png?raw=true)
+![alt text](https://github.com/Peace-Robotics-Studio/report-manager/blob/main/wiki/images/quick-report/7-Set-usual-first-name-field-title.png?raw=true)
+![alt text](https://github.com/Peace-Robotics-Studio/report-manager/blob/main/wiki/images/quick-report/8-Set-legal-first-name-field-title.png?raw=true)
+![alt text](https://github.com/Peace-Robotics-Studio/report-manager/blob/main/wiki/images/quick-report/9-Set-legal-last-name-field-title.png?raw=true)
+![alt text](https://github.com/Peace-Robotics-Studio/report-manager/blob/main/wiki/images/quick-report/10-Set-gender-field-title.png?raw=true)
+![alt text](https://github.com/Peace-Robotics-Studio/report-manager/blob/main/wiki/images/quick-report/11-Set-gender-identity-field-title.png?raw=true)
+![alt text](https://github.com/Peace-Robotics-Studio/report-manager/blob/main/wiki/images/quick-report/12-Set-enrollment-status-field-title.png?raw=true)
