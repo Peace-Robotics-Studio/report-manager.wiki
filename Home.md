@@ -38,7 +38,7 @@ Welcome to the Report Manager wiki!
 </tr>
 <tr>
 <td>[[Reference Guide]]</td>
-<td><a href="#">Configuration Options</a></td>
+<td><a href="Configuration">Configuration Options</a></td>
 <td><a href="#">Hacking the editor</a></td>
 <td><a href="wiki/Technical-Documentation">Technical Documentation</a></td>
 </tr>
