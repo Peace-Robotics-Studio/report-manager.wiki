@@ -1,7 +1,7 @@
 ## Table of Contents
 
 - [[Home]]
-- [[Feature Guide]]
+- [[Reference Guide]]
 - [[Configuration]]
   - [[Network]]
   - [[Collaboration]]
