@@ -8,4 +8,4 @@
   - [[Reports]]
   - [[Feedback]]
 - [[Development]]
-- [[architecture]]
+- [[Architecture]]
