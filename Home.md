@@ -40,7 +40,7 @@ Welcome to the Report Manager wiki!
 <td>[[Reference Guide]]</td>
 <td><a href="Configuration">Configuration Options</a></td>
 <td><a href="Development">Hacking the editor</a></td>
-<td><a href="wiki/Technical-Documentation">Technical Documentation</a></td>
+<td><a href="Architecture">Technical Documentation</a></td>
 </tr>
 <tr>
 <td valign="top">Basic information about how to setup and run the Report Manager.</td>
