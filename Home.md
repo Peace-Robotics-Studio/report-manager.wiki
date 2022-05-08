@@ -31,10 +31,10 @@ Welcome to the Report Manager wiki!
 </thead>
 <tbody>
 <tr>
-<td align="center"><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/about-icon.png"></td>
-<td align="center"><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/settings-icon.png"></td>
-<td align="center"><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/setup-icon.png"></td>
-<td align="center"><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/storage-icon.png"></td>
+<td halign="center"><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/about-icon.png"></td>
+<td halign="center"><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/settings-icon.png"></td>
+<td halign="center"><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/setup-icon.png"></td>
+<td halign="center"><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/storage-icon.png"></td>
 </tr>
 <tr>
 <td>[[Reference Guide]]</td>
