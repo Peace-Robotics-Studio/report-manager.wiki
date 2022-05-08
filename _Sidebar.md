@@ -3,7 +3,6 @@
 - [[Home]]
 - [[Installation Guide]]
 - [[Features]]
-  - [[Network]]
 - [[Configuration]]
   - [[Network]]
   - [[Collaboration]]
