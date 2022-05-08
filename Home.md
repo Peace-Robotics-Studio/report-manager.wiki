@@ -46,7 +46,7 @@ Welcome to the Report Manager wiki!
 <td valign="top">Basic information about how to setup and run the Report Manager.</td>
 <td valign="top">Details about how to configure the review filter.</td>
 <td valign="top">Information about how to setup a development environment to modify the Report Manager.</td>
-<td valign="top">Detailed technical information about how extend features of the editor and reviewer.</td>
+<td valign="top">Detailed technical information about how to extend features of the editor and reviewer.</td>
 </tr>
 </tbody>
 </table>
