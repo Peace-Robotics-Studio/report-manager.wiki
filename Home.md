@@ -37,7 +37,7 @@ Welcome to the Report Manager wiki!
 <td align="center"><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/storage-icon.png"></td>
 </tr>
 <tr>
-<td align="center">[[Reference Guide]]</td>
+<td align="center"><a href="Reference">Reference</a></td>
 <td align="center"><a href="Configuration">Configuration Options</a></td>
 <td align="center"><a href="Development">Hacking the editor</a></td>
 <td align="center"><a href="Architecture">Technical Documentation</a></td>
