@@ -2,4 +2,7 @@ Information related to the UI
 * Dialogs
 * Keyboard shortcuts
 
-Information related to obtaining data from MyEd
+
+
+## Exporting student data from MyEd:
+<a href="">Information related to obtaining data from MyEd</a>
