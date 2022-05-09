@@ -5,4 +5,4 @@ Information related to the UI
 
 
 ## Exporting student data from MyEd:
-<a href="Obtaining-Data-From-MyEd">Information related to obtaining data from MyEd</a>
+<a href="Instructions for extracting student data from MyEd</a>
