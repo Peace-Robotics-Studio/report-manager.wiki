@@ -5,13 +5,13 @@ Information related to the UI
 
 ## Setup
 * <a href="Enrollment">Enrollment</a>
-* Pronouns
+* <a href="Pronouns">Pronouns</a>
 ## Quick Reports
 ## Feedback
-* Recent Files
-* By Grade
-* By Teacher
-* By Class Code
-* By Date
+* <a href="Recent Files">Recent Files</a>
+* <a href="Feedback">By Grade</a>
+* <a href="Feedback">By Teacher</a>
+* <a href="Feedback">By Class Code</a>
+* <a href="Feedback">By Date</a>
 
 <a href="Obtaining-Data-From-MyEd">Instructions for extracting student data from MyEd</a>
