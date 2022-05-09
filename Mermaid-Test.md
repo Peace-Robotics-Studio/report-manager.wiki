@@ -1,3 +1,4 @@
+Rendered by Github's HTML pipeline and Viewscreen (Github's internal file rendering service)
 ```mermaid
   graph TD;
       A-->B;
